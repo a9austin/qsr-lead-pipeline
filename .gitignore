@@ -1,0 +1,36 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Credentials - NEVER commit these
+credentials/
+*.json
+!package.json
+
+# Logs
+*.log
+logs/
+
+# Data files
+data/
+*.csv
+*.xlsx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+playwright-report/
+test-results/
